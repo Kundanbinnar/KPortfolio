@@ -1,0 +1,161 @@
+
+
+.nav-link,.tab-links{
+    position: relative;
+}
+
+.nav-link::after,
+.tab-links::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2.5px;
+    width: 0;
+    background-color: rgb(43, 202, 186);
+    transition: width 0.4s ease;
+
+}
+
+.nav-link:hover::after{
+    width: 100%;
+    
+}
+
+.tab-links:hover::after{
+    width: 30%;
+    
+}
+
+#CarouselImg img{
+    max-height: 650px;
+    overflow: hidden;      
+}
+
+.carousel-caption h5{
+font-size: 3rem;
+font-weight: bold;
+}
+
+.carousel-caption p{
+font-size: 2rem;
+font-style: italic;
+}
+
+.carousel-caption {
+    top: 60%;                 
+    transform: translateY(-50%);  
+    text-align: center;        
+}
+
+#imgLogo img{
+    border: 3px solid rgb(31, 136, 146);
+    border-radius: 15px;
+    width: 400px;
+    height: 400px;
+}
+
+#about, #project {
+    margin: 6% 20% 6% 12%;
+}
+
+#introContent h1{
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: 10px;
+}
+
+#introContent p{
+    width: 750px;   
+}
+
+
+
+.tab-content{
+    display: none;
+}
+
+#education{
+    display: block;
+}
+
+.tab-content span{
+    color: rgb(106, 219, 217);
+    font-weight: bold;
+}
+
+.skill-progress{
+    width: 0%;
+    transition:  width 4s ease;
+}
+
+
+
+
+.progress.active {
+   box-shadow: 0 0 6px rgba(0, 255, 255, 0.9),
+              0 0 10px rgba(0, 200, 200, 0.7);
+}
+
+.skills-bar li.active {
+  color: #d11717;
+  font-size: 18px;
+}
+
+.height-bar{
+    height: 15px;
+}
+
+.show-more-btn{
+    background-color:  rgb(45, 213, 210);
+    color: white;
+    border: 2px solid rgb(43, 167, 188);
+    transition: 0.3s ease;
+    transform: translateY(0);
+}
+
+.show-more-btn:hover{
+    background-color:white;
+    color:  rgb(45, 213, 210);
+
+}
+
+.card {
+
+    background-color: black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+}
+
+.card:hover{
+    transform: scale(1.07);       
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+     background: linear-gradient(135deg, #386ddf, #2575fc);
+}
+
+.contactForm form{
+    width: 100%;
+}
+
+.contactForm input, .contactForm textarea{
+  width: 50%;
+  margin-bottom: 20px; 
+  padding: 13px;
+  background-color: rgb(54, 52, 52);
+  border-radius: 3px;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  color: white;
+
+}
+
+.footer .icons a{
+    margin: 0 10px;
+  transition: 0.3s ease;
+  text-decoration: none;
+    color:black
+}
+
+.footer .icons a:hover {
+    color: rgb(181, 88, 88)         /* hover color, optional */
+}
